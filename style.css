@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 500px;
+  background: #c6c3f13b;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.top h2 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.top p {
+  font-size: 14px;
+}
+
+
+.priority {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.priority.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+
+.time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 15px;
+}
+.time time{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.time-left {
+  color: #f97316;
+}
+
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.status {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #facc15;
+  border-radius: 50%;
+}
+
+
+.actions{
+    display: flex;
+    gap: 10px;
+}
+.actions button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 14px;
+
+}
+.edit{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.delete {
+  color: #ef4444;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+
+.tags span {
+  background: #e5e7eb;
+  padding: 5px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+
+.updated {
+  font-size: 12px;
+  border-top: 1px solid black;
+  padding-top: 10px;
+}

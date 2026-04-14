@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="container">
+    <div class="card" data-testid="test-todo-card" >
+      <div class="top">
+        <div class="head">
+          <h2 data-testid="test-todo-title" >Build a website</h2>
+          <p data-testid="test-todo-description" >An e-commerce website for a fashion company.</p>
+        </div>
+        
+        <span data-testid="test-todo-priority"  aria-label="priority" class="priority high">High Priority</span>
+      </div>
+
+      <div class="time">
+        <time data-testid="test-todo-due-date" > <img src="icon/flat-color-icons--calendar.svg" alt="">Due: April 30, 2026</time>
+        <time  data-testid="test-todo-time-remaining" class="time-left"> <img src="icon/glyphs-poly--hourglass-50.svg" alt=""> 3 days left</time>
+      </div>
+
+   
+      <div class="status-row">
+        <div class="status">
+          <span data-testid="test-todo-status"  class="dot"></span> Pending
+        </div>
+
+        <div class="actions">
+          <button  class="edit" data-testid="test-todo-edit-button" > <img src="icon/uil--edit.png" alt=""> Edit</button>
+          <button class="delete" data-testid="test-todo-delete-button" > <img src="icon/proicons--cancel.png" alt=""> Delete</button>
+        </div>
+      </div>
+
+      
+      <div class="footer">
+        <label class="checkbox" data-testid="test-todo-complete-toggle" >
+          <input type="checkbox">
+          <label>Mark as Complete</label>
+        </label>
+
+        <div role="list" class="tags" data-testid="test-todo-tags" >
+          <span data-testid="test-todo-tag-work" >Design</span>
+          <span data-testid="test-todo-tag-work" >Website</span>
+          <span data-testid="test-todo-tag-work" >UI/UX</span>
+        </div>
+      </div>
+
+  
+      <div class="updated">
+        Last updated 2 hours ago
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
