@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IdeaHub | Notifications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "primary-container": "#7b9cff",
+                "surface-container-lowest": "#ffffff",
+                "primary": "#0050d4",
+                "surface-tint": "#0050d4",
+                "secondary-dim": "#3b43aa",
+                "on-primary-fixed": "#000000",
+                "secondary-container": "#cbceff",
+                "primary-fixed-dim": "#658eff",
+                "on-error-container": "#570008",
+                "secondary-fixed": "#cbceff",
+                "on-surface-variant": "#595c5e",
+                "on-primary-fixed-variant": "#00266e",
+                "tertiary-dim": "#802d7d",
+                "inverse-primary": "#618bff",
+                "tertiary": "#8e3a8a",
+                "on-primary": "#f1f2ff",
+                "inverse-on-surface": "#9a9d9f",
+                "surface-container-low": "#eef1f3",
+                "on-secondary": "#f3f1ff",
+                "on-tertiary": "#ffeef8",
+                "tertiary-fixed": "#fe9cf4",
+                "on-tertiary-fixed": "#480049",
+                "on-primary-container": "#001e5a",
+                "secondary-fixed-dim": "#bbbfff",
+                "on-secondary-fixed-variant": "#3c45ab",
+                "on-secondary-container": "#323aa2",
+                "tertiary-container": "#fe9cf4",
+                "error": "#b31b25",
+                "tertiary-fixed-dim": "#ef8fe5",
+                "on-tertiary-container": "#661466",
+                "on-surface": "#2c2f31",
+                "surface-dim": "#d0d5d8",
+                "on-tertiary-fixed-variant": "#711f6f",
+                "surface-container-highest": "#d9dde0",
+                "outline": "#747779",
+                "surface-container-high": "#dfe3e6",
+                "outline-variant": "#abadaf",
+                "on-error": "#ffefee",
+                "primary-dim": "#0046bb",
+                "surface-variant": "#d9dde0",
+                "surface-bright": "#f5f7f9",
+                "on-secondary-fixed": "#1c248e",
+                "inverse-surface": "#0b0f10",
+                "error-dim": "#9f0519",
+                "background": "#f5f7f9",
+                "on-background": "#2c2f31",
+                "error-container": "#fb5151",
+                "surface": "#f5f7f9",
+                "primary-fixed": "#7b9cff",
+                "surface-container": "#e5e9eb",
+                "secondary": "#4850b7"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "fontFamily": {
+                "headline": ["Manrope"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f7f9;
+        }
+        .headline-font {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-200/50 transition-colors rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+</button>
+<h1 class="font-['Manrope'] font-bold tracking-tight text-xl font-extrabold text-slate-900">Architect</h1>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Close-up portrait of a professional woman with soft natural lighting and a minimalist grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNEXIq-W-xsebrIfBMCOV5QztbfRLpvGrsAhXuecut1RklExfZPvjcyiPqUctD6NbYnUHz1K7B9P5-Qj2rOJr2cJ6MIG7O1jujNOG_r3npCnDnaTGPuvrC8m_2IWVTko_863Ir6Akp7BQ4qHR3ZYEQ5VKfu8YnHiFEr15haoFopFawyf5uRPKVvJOs06zSvJUCd68Wxk8aiWsyXsab6U_u-xWfoBobpRFWVDhXmBlTCMmSw0JZ-UAVZNnWnVNan0UWdwaVCqx4yVw"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto">
+<!-- Header Section -->
+<header class="mb-10">
+<span class="font-label text-[10px] font-semibold uppercase tracking-widest text-primary mb-2 block">Updates &amp; Activity</span>
+<div class="flex justify-between items-end">
+<h2 class="font-headline text-4xl font-extrabold tracking-tight text-on-surface">Notifications</h2>
+<button class="text-primary text-sm font-semibold hover:underline decoration-2 underline-offset-4 transition-all">Mark all as read</button>
+</div>
+</header>
+<!-- Notification List -->
+<div class="space-y-4">
+<!-- Trending Alert -->
+<div class="group relative bg-surface-container-lowest p-6 rounded-full transition-all duration-300 hover:bg-white hover:shadow-[0_12px_32px_-4px_rgba(44,47,49,0.06)] cursor-pointer">
+<div class="flex items-start gap-5">
+<div class="flex-shrink-0 w-12 h-12 bg-tertiary-container/30 flex items-center justify-center rounded-full text-tertiary">
+<span class="material-symbols-outlined" data-icon="trending_up" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline font-bold text-on-surface">Your idea is trending!</h3>
+<span class="text-[11px] font-medium text-outline-variant font-label">2M AGO</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">"The Ocean Cleanup AI" project has reached the front page of Global Tech Hub.</p>
+</div>
+<div class="w-2 h-2 rounded-full bg-primary mt-2"></div>
+</div>
+</div>
+<!-- Comment Alert -->
+<div class="group relative bg-surface-container-low/50 p-6 rounded-full transition-all duration-300 hover:bg-surface-container-lowest hover:shadow-[0_12px_32px_-4px_rgba(44,47,49,0.06)] cursor-pointer">
+<div class="flex items-start gap-5">
+<div class="flex-shrink-0 w-12 h-12 bg-primary-container/20 flex items-center justify-center rounded-full text-primary">
+<span class="material-symbols-outlined" data-icon="chat_bubble" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline font-bold text-on-surface">Someone commented on your project</h3>
+<span class="text-[11px] font-medium text-outline-variant font-label">1H AGO</span>
+</div>
+<div class="flex items-center gap-3 mt-2">
+<img alt="User" class="w-6 h-6 rounded-full object-cover" data-alt="Professional man with glasses smiling in a bright studio environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHaZUr8hmQ6Fnp3pfzFnNtker3FXFj0Y15VTAhvnVXlDL9NbGUL_dJMZ6dHJF4uBGZY_dDzO-F_K14DSubJsOoEweLwNxwvQQZbXvhETjwDfv0pevAA4Ug8OqNlIAdsVpuiXAw6YPdIxajaGiwwb8Jnbyxn4ukagDEK-aE2QQbbO1QNyPci_64WiX6qwGy1ZieB_-1mNvT13WVp9TzjkOEBBCBfLHBP67T6Tf3ngPG0hus50JWRY9WAkCtdFKzRs8OKpOksCSD5Lo"/>
+<p class="text-on-surface-variant text-sm leading-relaxed"><span class="font-semibold text-on-surface">David Chen</span>: "This approach to modular architecture is revolutionary. Have you considered..."</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Team Member Alert -->
+<div class="group relative bg-surface-container-low/50 p-6 rounded-full transition-all duration-300 hover:bg-surface-container-lowest hover:shadow-[0_12px_32px_-4px_rgba(44,47,49,0.06)] cursor-pointer">
+<div class="flex items-start gap-5">
+<div class="flex-shrink-0 w-12 h-12 bg-secondary-container/30 flex items-center justify-center rounded-full text-secondary">
+<span class="material-symbols-outlined" data-icon="person_add" style="font-variation-settings: 'FILL' 1;">person_add</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline font-bold text-on-surface">New team member joined</h3>
+<span class="text-[11px] font-medium text-outline-variant font-label">4H AGO</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">Sarah Jenkins joined the <span class="font-semibold text-on-surface">Urban Oasis</span> project as a Lead Architect.</p>
+</div>
+</div>
+</div>
+<!-- Yesterday Divider (Tonal Layering instead of Lines) -->
+<div class="pt-8 pb-4">
+<span class="font-label text-[10px] font-bold uppercase tracking-widest text-outline-variant">Yesterday</span>
+</div>
+<!-- Milestone Alert -->
+<div class="group relative bg-surface-container-low/50 p-6 rounded-full transition-all duration-300 hover:bg-surface-container-lowest hover:shadow-[0_12px_32px_-4px_rgba(44,47,49,0.06)] cursor-pointer">
+<div class="flex items-start gap-5">
+<div class="flex-shrink-0 w-12 h-12 bg-primary-container/20 flex items-center justify-center rounded-full text-primary">
+<span class="material-symbols-outlined" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline font-bold text-on-surface">Project Milestone Reached</h3>
+<span class="text-[11px] font-medium text-outline-variant font-label">1D AGO</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">Sustainability Lab has completed Phase 1: Resource Analysis.</p>
+</div>
+</div>
+</div>
+<!-- System Alert -->
+<div class="group relative bg-surface-container-low/50 p-6 rounded-full transition-all duration-300 hover:bg-surface-container-lowest hover:shadow-[0_12px_32px_-4px_rgba(44,47,49,0.06)] cursor-pointer">
+<div class="flex items-start gap-5">
+<div class="flex-shrink-0 w-12 h-12 bg-surface-container-highest/50 flex items-center justify-center rounded-full text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="settings" style="font-variation-settings: 'FILL' 1;">settings</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline font-bold text-on-surface">Security Update</h3>
+<span class="text-[11px] font-medium text-outline-variant font-label">1D AGO</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">A new login was detected from a Chrome browser on macOS.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Empty State Hint (Tonal shift) -->
+<div class="mt-12 text-center p-8 bg-surface-container-low rounded-[2rem]">
+<p class="text-outline-variant text-xs font-label uppercase tracking-widest">You're all caught up for today</p>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/70 backdrop-blur-2xl rounded-t-3xl z-50 shadow-[0_-12px_32px_-4px_rgba(44,47,49,0.06)]">
+<a class="flex flex-col items-center justify-center text-slate-400 py-2 px-4 hover:text-blue-500 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 py-2 px-4 hover:text-blue-500 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="account_tree">account_tree</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-wider mt-1">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-blue-600 to-blue-400 text-white rounded-xl py-2 px-4 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="notifications" style="font-variation-settings: 'FILL' 1;">notifications</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-wider mt-1">Alerts</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 py-2 px-4 hover:text-blue-500 active:scale-90 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+<!-- FAB Suppression Logic: Not rendering on this screen as per "Contextual FAB Suppression" rule for details/focused views -->
+</body></html>

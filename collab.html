@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IdeaHub | Collaboration Board</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#7b9cff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#0050d4",
+                        "surface-tint": "#0050d4",
+                        "secondary-dim": "#3b43aa",
+                        "on-primary-fixed": "#000000",
+                        "secondary-container": "#cbceff",
+                        "primary-fixed-dim": "#658eff",
+                        "on-error-container": "#570008",
+                        "secondary-fixed": "#cbceff",
+                        "on-surface-variant": "#595c5e",
+                        "on-primary-fixed-variant": "#00266e",
+                        "tertiary-dim": "#802d7d",
+                        "inverse-primary": "#618bff",
+                        "tertiary": "#8e3a8a",
+                        "on-primary": "#f1f2ff",
+                        "inverse-on-surface": "#9a9d9f",
+                        "surface-container-low": "#eef1f3",
+                        "on-secondary": "#f3f1ff",
+                        "on-tertiary": "#ffeef8",
+                        "tertiary-fixed": "#fe9cf4",
+                        "on-tertiary-fixed": "#480049",
+                        "on-primary-container": "#001e5a",
+                        "secondary-fixed-dim": "#bbbfff",
+                        "on-secondary-fixed-variant": "#3c45ab",
+                        "on-secondary-container": "#323aa2",
+                        "tertiary-container": "#fe9cf4",
+                        "error": "#b31b25",
+                        "tertiary-fixed-dim": "#ef8fe5",
+                        "on-tertiary-container": "#661466",
+                        "on-surface": "#2c2f31",
+                        "surface-dim": "#d0d5d8",
+                        "on-tertiary-fixed-variant": "#711f6f",
+                        "surface-container-highest": "#d9dde0",
+                        "outline": "#747779",
+                        "surface-container-high": "#dfe3e6",
+                        "outline-variant": "#abadaf",
+                        "on-error": "#ffefee",
+                        "primary-dim": "#0046bb",
+                        "surface-variant": "#d9dde0",
+                        "surface-bright": "#f5f7f9",
+                        "on-secondary-fixed": "#1c248e",
+                        "inverse-surface": "#0b0f10",
+                        "error-dim": "#9f0519",
+                        "background": "#f5f7f9",
+                        "on-background": "#2c2f31",
+                        "error-container": "#fb5151",
+                        "surface": "#f5f7f9",
+                        "primary-fixed": "#7b9cff",
+                        "surface-container": "#e5e9eb",
+                        "secondary": "#4850b7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-blue-600 dark:text-blue-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors p-2 rounded-xl active:scale-95 duration-200">
+                grid_view
+            </button>
+<h1 class="text-xl font-extrabold text-slate-900 dark:text-slate-100 font-headline tracking-tight">IdeaHub Board</h1>
+</div>
+<div class="hidden md:flex items-center gap-8 text-sm font-semibold uppercase tracking-wider font-label">
+<a class="text-blue-700 dark:text-blue-300" href="#">Projects</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-500 transition-colors" href="#">Team</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-500 transition-colors" href="#">Insights</a>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex -space-x-2">
+<img alt="Team member" class="w-8 h-8 rounded-full border-2 border-white" data-alt="portrait of a professional woman with a friendly expression in a brightly lit modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd2r74x9NLC-fEYdycDFZTbjQGVF574vfIhs_jTBuAoNAzKBGlN2slpFe80HemaUci_AIh4uypCS3aJyWecvJgJT01SZOG-NIV1vi-UPChkSQtN9MVz74brQ0672nQkjro4alKQuDw5sIvaaEq3L2D5TL-qON1M0iDD8kSddG6j2UNIClomKB-rVrp6WFVFsi3_OAiRXlsdwmzshnRJedMygEbJfs0p6B5AIrKkYtCS6JS_Bo4u_wk-jGKZJ3WEAjKiGhJpguBDq0"/>
+<img alt="Team member" class="w-8 h-8 rounded-full border-2 border-white" data-alt="headshot of a creative professional man with glasses smiling against a soft blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeFQpGIawbIihwa3QfK1blCpWqtIxjLHliLTwH56odtE6sePIjC0AhqbOMwPFVmcdNevBsCOU0XkvPqfc3eVmlRcVNnb8QhSER4eDKf_3G12SQtKTdKO5VfJWnnrOu8CtoK0jOuElc_S6Ik7LVuJ2YB3LHVBxfd2oIeHPSJA5aaWxZ-P-R762oER6aw1giapU2-fPrfo_FXyLRQc1D0i36-mvqtiSDLOeUbjxdU4yq1xUDd9zCQNucK76aYMdXcmtgICd1fX1_y2o"/>
+</div>
+<img alt="user profile avatar" class="w-10 h-10 rounded-full bg-surface-container-high p-0.5 object-cover" data-alt="professional male profile avatar with soft studio lighting and a clean neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsX8vqwSCp7-F9_v-EDeTE_rhrI68s_xNpv91YeE-cqrRTb2PRiSFrvcsBCFP3RNOsiLBCCgoMUrjQuNrvZ9_twvBtRWrCJ9Duy8mYO1Kda7DSmYCHhwf3g9mjxHHLaukG5FYo0xelmJ6OyJsxhZYozk9wv07By1pMGnIQYzrgvS06bHJfH3HmmS83FFaFwc730ZFfGr8ZHwlpF1O01BnmkiYklU5xA8diuqHPOSnjvgYgz6DAmgCh6vmmiu1ySZH6BxAd-b1yE7o"/>
+</div>
+</header>
+<main class="pt-24 pb-32 min-h-screen">
+<!-- Board Header -->
+<section class="px-8 mb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="text-xs font-bold uppercase tracking-[0.2em] text-primary mb-2 block">Project Workspace</span>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight text-on-surface">Architectural Sprint Q4</h2>
+<p class="text-on-surface-variant mt-2 max-w-lg">Design-led innovation for the next generation of fluid workspaces and digital sanctuaries.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="bg-surface-container-highest text-on-surface px-6 py-3 rounded-full font-semibold text-sm hover:bg-surface-container-high transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">filter_list</span> Filter
+                </button>
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-6 py-3 rounded-full font-semibold text-sm shadow-lg shadow-primary/20 flex items-center gap-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">add</span> New Task
+                </button>
+</div>
+</section>
+<!-- Horizontal Board -->
+<div class="px-8 overflow-x-auto hide-scrollbar flex gap-8 pb-8">
+<!-- Column: To Do -->
+<div class="flex-shrink-0 w-80 md:w-96 flex flex-col gap-4">
+<div class="flex items-center justify-between px-2 mb-2">
+<div class="flex items-center gap-2">
+<h3 class="font-headline font-bold text-lg text-on-surface">To Do</h3>
+<span class="bg-surface-container-high text-on-surface-variant px-2.5 py-0.5 rounded-full text-xs font-bold">4</span>
+</div>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-on-surface">more_horiz</button>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Task Card -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_32px_-4px_rgba(44,47,49,0.06)] group hover:bg-surface-container-low transition-colors cursor-grab active:cursor-grabbing">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-tertiary-container/30 text-on-tertiary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">High Priority</span>
+<span class="material-symbols-outlined text-outline-variant opacity-0 group-hover:opacity-100 transition-opacity">edit_note</span>
+</div>
+<h4 class="font-headline font-bold text-on-surface mb-2 leading-snug">Refine Glassmorphism Navigation</h4>
+<p class="text-sm text-on-surface-variant mb-6">Implement 24px backdrop-blur for the persistent floating action bar.</p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-1.5">
+<img alt="Assignee" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="creative designer portrait with colorful background and modern aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE87x_WnWqluZLL4BnJb02EZPYC6h9qiMh4O1t7o37i2rC5zgeO4KCrI8ytw8wFkI7NUf73WjdcRgv-9MAPEGyizs-bfpFVaAK8AVOFZvD2r1yVJOGPp3Ajsn4utKHQVcobmx8mTQiU0c1VtxZDdZsJaMDAzrbdtMSzs6Zuhv5UrvFAQGqRImBrkgAmScPNIQRBI9BvDX2g4hMoXxP4BnZgTtFskxDKm8TdKGlvXhtPZbohMb9SQrtr1XOi9gS8eRubDBIRRLV_yo"/>
+</div>
+<div class="flex items-center gap-3 text-outline-variant">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">chat_bubble</span><span class="text-xs">4</span></div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">attach_file</span><span class="text-xs">2</span></div>
+</div>
+</div>
+</div>
+<!-- Task Card -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_32px_-4px_rgba(44,47,49,0.06)] group hover:bg-surface-container-low transition-colors cursor-grab active:cursor-grabbing">
+<div class="mb-4">
+<img alt="Task Cover" class="w-full h-32 object-cover rounded-lg mb-4" data-alt="abstract close-up of colorful fiber optic cables glowing with blue and purple light in a tech environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARrOFhzIgvU7KSxDvvwnay-8lrh_-mLTvNjg9GbwUIugX91m9ksMAED9GV0ICFGrr7vuvOypiARCnw6asnRo8WEQGO-kxdVkCziUkAZtCeNVai3dMCXdQrBRNQc5ZGwyfwO-YPGwdqgruGDpT3G5t4D8uQGxoY1z7Q3Xr2UkxQSlP2xG9RZrZf8HZYh19tS1rtJp84PqswO5r5yRuu9aZayWfTIt76N4wpRh1YzMEosQ20_rUpVYOmruYJOv7SswNAecM1WPI5Xrs"/>
+<span class="bg-secondary-container/30 text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Concept</span>
+</div>
+<h4 class="font-headline font-bold text-on-surface mb-2 leading-snug">Define Tonal Layering Palette</h4>
+<p class="text-sm text-on-surface-variant mb-6">Researching the interplay between warm whites and cool slates.</p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-1.5">
+<img alt="Assignee" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="portrait of a focused woman with creative lighting and modern professional vibe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0LQc3_Cxw6MZ-tG9nPSOr0-JLltbAoNA30tUi92BH9_hM8pLaLyHCFVA6z8miWXAN3beMvcXm8cxYbx0NLuMQ20ERFuEjP8Iycaz34sOXOhTXy7ovjLWgO_TH1mBcVhCtkaWQiZeANmQUZ9N-Hhmpy1cIMxmlMAHkC86XcPdHd6InyuDPbBHOpv2yx8WXe7XerUw2PKlNiKLKdKF2biNEn_6D7QCACG-N6DuVmmYzeag09QP2bfCaJM-M64lKhZJ-ENAuwDUsKw4"/>
+<img alt="Assignee" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="profile of a male creative director in a minimalist studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8JHcNQSIIOpw-cXPC1U1MV-quVS4H6QNegTJMGwH5laY4rc4X37a2wvNuOMH3XuSVYHB-my1Qpbp8nOqZvPvMkJxC0sX5E0-OPf7k8NE7-eqLeD8z1VBZDkWv9r8zqiUMzGUvj_g8FmghKNMTfyDHR3xYKMWLTqo01jMM7zpAAS-HZ3XsFo-bbMgz4QgkbYmjyGRgBo1g4kTPEUHgW2EcuCUkzMrHY_dxUoOXK34d2n2dPUd_eWYsD7rziSuHPkNk_LjyW_sQAhE"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Column: In Progress -->
+<div class="flex-shrink-0 w-80 md:w-96 flex flex-col gap-4">
+<div class="flex items-center justify-between px-2 mb-2">
+<div class="flex items-center gap-2">
+<h3 class="font-headline font-bold text-lg text-on-surface">In Progress</h3>
+<span class="bg-primary text-white px-2.5 py-0.5 rounded-full text-xs font-bold">2</span>
+</div>
+<button class="material-symbols-outlined text-on-surface-variant">more_horiz</button>
+</div>
+<div class="flex flex-col gap-4">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_32px_-4px_rgba(44,47,49,0.06)] group hover:bg-surface-container-low transition-colors cursor-grab active:cursor-grabbing">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-primary-container/30 text-on-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Core Dev</span>
+</div>
+<h4 class="font-headline font-bold text-on-surface mb-2 leading-snug">Asymmetric Dashboard Layout</h4>
+<p class="text-sm text-on-surface-variant mb-6">Building the grid-free layout components for the main workspace view.</p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-1.5">
+<img alt="Assignee" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="candid portrait of a designer working in a sunlit studio with soft bokeh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAR8ymqrzksPBXl_4HMhRXZ6z8Sw0Pz441tOgArZ_S6gdmE_V0CehylZW97yudmHQa5P4rx5BMYIqbg7a5N_hWA0AAOBxtSppyqfAmA8HUzAeKTe0104iKagjbnV7FXmVBYkIZdVB5nb0nzYeVUsEBkqLuGyWPQZ_p97ZOuZ8448g2OprMEmclvs0XSyEnnLoYz9p1LXnLzd9QKk3Hh3TBNLzube0oNKQ0XtCuU_lfTAfamOpNjmjVnxw0zRb7ujZF5TCz82VJ7gTA"/>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_32px_-4px_rgba(44,47,49,0.06)] group hover:bg-surface-container-low transition-colors border-2 border-primary/10">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-1.5">
+<span class="bg-tertiary-container/30 text-on-tertiary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Urgent</span>
+<span class="bg-surface-container-highest text-on-surface-variant px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Design</span>
+</div>
+</div>
+<h4 class="font-headline font-bold text-on-surface mb-2 leading-snug">Collaborative Board Logic</h4>
+<p class="text-sm text-on-surface-variant mb-6">Drafting the real-time card movement protocol for IdeaHub.</p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-1.5">
+<img alt="Assignee" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="professional male profile avatar with soft studio lighting and a clean neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCychT1twjtyE4D3TR3iDEaaJy63nvzeLPJEu_gQIza7WpwNYqeYgZ_lgmwoQXu2masePgaqaTZVAFZoxG8Es2SbNyFytwPhaQQ1rD_EWtFhU8VRkgYoZFD122vgqFkg3wyBCTe_oBVyDroeycWbi7VO5yaGzcOpbsTIbxJUR8w905PsU22zRAHETdvg56Nouz4NXpNGWRmRu9_8zegQWWi73iXbJ_VDeAe872fSwCLX8u3WRIHa5DTSx8qziE1cepSHYXNN0y8Ptw"/>
+</div>
+<span class="text-[10px] font-bold text-primary flex items-center gap-1 uppercase tracking-tighter">
+<span class="material-symbols-outlined text-[14px]">sync</span> Syncing
+                            </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Column: Done -->
+<div class="flex-shrink-0 w-80 md:w-96 flex flex-col gap-4">
+<div class="flex items-center justify-between px-2 mb-2">
+<div class="flex items-center gap-2">
+<h3 class="font-headline font-bold text-lg text-on-surface">Done</h3>
+<span class="bg-green-100 text-green-700 px-2.5 py-0.5 rounded-full text-xs font-bold">12</span>
+</div>
+<button class="material-symbols-outlined text-on-surface-variant">more_horiz</button>
+</div>
+<div class="flex flex-col gap-4 opacity-70">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_32px_-4px_rgba(44,47,49,0.06)] group grayscale hover:grayscale-0 transition-all">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-surface-container-highest text-on-surface-variant px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Archive</span>
+<span class="material-symbols-outlined text-green-600" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h4 class="font-headline font-bold text-on-surface mb-2 leading-snug line-through">Project Discovery Phase</h4>
+<p class="text-sm text-on-surface-variant mb-6">Initial research and competitor analysis for the Fluid Architect system.</p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-1.5">
+<img alt="Assignee" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="professional female portrait in soft office lighting with friendly expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZIAg5qyjz-fEWxv3h1T3rFXtnYa4XitNurTh1F8ehMKGE6KngCqApjlevv88TxL_Ejuzgiaxdzu4I4j39roW2PUyOjmDXcjVkuExn-5oe63NCZYNGV-QrVaFaVJxSGwrEuwhEbJlV9oOAAbYFQb7o2paIV2FhNsvG65XoE0Sq92XFXFEYcd_RAE8YUnpO1uWg7QufOGWYK2WutLDFIxWs-FA-zEyGrawpGGl9rI3-qHH9XCTgrc4BVBdTktsNr8d8c5cZJe0zkz8"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Add Column Button -->
+<div class="flex-shrink-0 w-80 md:w-96">
+<button class="w-full h-24 border-2 border-dashed border-outline-variant/30 rounded-2xl flex flex-col items-center justify-center gap-2 text-outline-variant hover:bg-surface-container-low hover:border-primary/30 hover:text-primary transition-all group">
+<span class="material-symbols-outlined text-3xl">add_circle</span>
+<span class="font-headline font-bold uppercase text-xs tracking-widest">Add Section</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/70 dark:bg-slate-900/70 backdrop-blur-2xl rounded-t-3xl z-50 shadow-[0_-12px_32px_-4px_rgba(44,47,49,0.06)]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 px-4 hover:text-blue-500 transition-transform active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-blue-600 to-blue-400 text-white rounded-xl py-2 px-4 shadow-lg shadow-blue-500/20 active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_tree</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-wider mt-1">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 px-4 hover:text-blue-500 transition-transform active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-wider mt-1">Alerts</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 px-4 hover:text-blue-500 transition-transform active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+<!-- Floating Focus Action (Signature Component) -->
+<div class="fixed bottom-8 right-8 z-[60] hidden md:flex items-center gap-4 bg-surface-container-lowest/70 backdrop-blur-xl border border-outline-variant/10 p-2 rounded-full shadow-2xl">
+<div class="flex items-center px-4 gap-2 border-r border-outline-variant/20">
+<span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+<span class="text-xs font-bold text-on-surface uppercase tracking-widest">System Online</span>
+</div>
+<button class="w-14 h-14 bg-gradient-to-br from-primary to-primary-container text-white rounded-full flex items-center justify-center shadow-lg shadow-primary/30 hover:scale-105 active:scale-90 transition-all">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+</body></html>
